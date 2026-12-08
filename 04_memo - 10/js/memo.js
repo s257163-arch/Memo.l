@@ -108,11 +108,7 @@ function delLocalStorage() {
             }
             viewStorage();
             let w_msg =
-              "LocalStorageから" +
-              key +
-              " " +
-              value +
-              "件を削除(delete)しました。";
+              "LocalStorageから" + w_cnt + "件を削除(delete)しました。";
             let sound = new Audio("../sound/mm 3.mp3");
             sound.play();
             Swal.fire({
